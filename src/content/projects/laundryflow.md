@@ -6,7 +6,7 @@ status: "Frontend demo"
 year: 2026
 role: "Frontend / pricing logic"
 stack: ["React", "JavaScript", "Vite", "Tailwind CSS"]
-summary: "A local laundry management app for orders, flexible pricing, deposits, and pickup."
+summary: "A laundry shop demo for quoting mixed services, recording a deposit, and tracking an order from drop-off to pickup. Staff and admin views are simulated."
 image: "/images/laundryflow.webp"
 cardImage: "/images/laundryflow-card.webp"
 alt: "LaundryFlow dashboard with order totals and pickup activity"
@@ -14,11 +14,16 @@ mediaType: "Screenshot"
 rank: 5
 featured: false
 repository: "https://github.com/Tristan-coder/LaundryFlow-Frontend-Only"
+demo: "https://laundry-flow-frontend-only.vercel.app/"
 ---
 
 ## Overview
 
 A frontend-only management demo for a fictional laundry shop, with staff and administrator views.
+
+## What to try
+
+Create an order that combines services, record a mock deposit, and check the balance due at pickup.
 
 ## Problem
 

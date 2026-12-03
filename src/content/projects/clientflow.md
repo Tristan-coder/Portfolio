@@ -6,7 +6,7 @@ status: "Frontend demo"
 year: 2026
 role: "Frontend / data modeling"
 stack: ["React", "TypeScript", "IndexedDB", "Vite"]
-summary: "A CRM demo for qualifying leads, managing deals, and distinguishing sales forecasts from booked revenue."
+summary: "A sales CRM demo for qualifying leads, assigning follow-ups, and moving deals through a pipeline. Reports separate weighted forecasts from closed sales."
 image: "/images/clientflow.webp"
 cardImage: "/images/clientflow-card.webp"
 alt: "ClientFlow CRM board with deals organized by pipeline stage"
@@ -14,11 +14,16 @@ mediaType: "Screenshot"
 rank: 1
 featured: true
 repository: "https://github.com/Tristan-coder/ClientFlow-Frontend-Only"
+demo: "https://client-flow-frontend-only.vercel.app/"
 ---
 
 ## Overview
 
 A browser-based CRM concept for a fictional sales team. The demo covers lead qualification, customer records, activities, and a visual deal board.
+
+## What to try
+
+Use a demo account to browse the deal board and compare the open forecast with closed-won revenue.
 
 ## Problem
 

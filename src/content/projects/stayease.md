@@ -6,7 +6,7 @@ status: "Frontend demo"
 year: 2026
 role: "Frontend / booking logic"
 stack: ["React", "TypeScript", "Next.js", "Tailwind CSS"]
-summary: "A fictional hotel booking experience with guest checkout, room availability, reservation history, and an admin demo."
+summary: "A fictional boutique hotel demo with date-based room availability, simulated reservations and cancellations, and an admin view of room inventory."
 image: "/images/stayease.webp"
 cardImage: "/images/stayease-card.webp"
 alt: "StayEase hotel homepage with a resort photograph and room booking entry point"
@@ -14,11 +14,16 @@ mediaType: "Screenshot"
 rank: 7
 featured: false
 repository: "https://github.com/Tristan-coder/StayEase-Frontend-Only"
+demo: "https://stay-ease-frontend-only.vercel.app/"
 ---
 
 ## Overview
 
 A frontend reservation demo for a fictional boutique property in El Nido.
+
+## What to try
+
+Search for dates, choose a room, and complete a reservation with fictional guest details. Cancel it in **My Bookings** to see how inventory updates.
 
 ## Problem
 

@@ -16,6 +16,10 @@ const d=entry.data;
   <a class="text-link" href="/projects/"><ArrowLeft size={17}/> Back to project archive</a>
   <p class="eyebrow"><span></span>{d.category} / {d.year}</p>
   <h1>{d.title}<span>.</span></h1><p>{d.subtitle}</p>
+  {(d.demo||d.repository)&&<div class="actions case-actions">
+    {d.demo&&<a class="button primary" href={d.demo}>Open live demo <ArrowUpRight size={17} aria-hidden="true"/></a>}
+    {d.repository&&<a class="button secondary" href={d.repository}>View on GitHub <ArrowUpRight size={17} aria-hidden="true"/></a>}
+  </div>}
   <div class="case-facts panel"><div><span>PROJECT TYPE</span><strong>{d.status}</strong></div><div><span>FOCUS</span><strong>{d.role}</strong></div><div><span>YEAR</span><strong>{d.year}</strong></div></div>
 </section>
 <div class="wrap case-layout content-bottom">
@@ -24,10 +28,6 @@ const d=entry.data;
     <article class="prose"><Content/></article>
     <a class="next-case panel" href={'/projects/'+next.id+'/'}><span><small>NEXT CASE STUDY</small><b>{next.data.title}</b></span><ArrowRight size={23}/></a>
   </div>
-  <aside class="case-aside"><div class="panel"><p class="eyebrow"><Layers3 size={17}/> PROJECT STACK</p><ul class="tags">{d.stack.map(t=><li><a href={techHref(t)}>{t}</a></li>)}</ul><div class="case-links">
-  {d.demo&&<a class="text-link" href={d.demo}>Open demo <ArrowUpRight size={17}/></a>}
-  {d.repository&&<a class="text-link" href={d.repository}>View on GitHub <ArrowUpRight size={17}/></a>}
-  {!(d.demo||d.repository)&&<p>Public demo and repository links aren’t listed yet.</p>}
-  </div></div></aside>
+  <aside class="case-aside"><div class="panel"><p class="eyebrow"><Layers3 size={17}/> PROJECT STACK</p><ul class="tags">{d.stack.map(t=><li><a href={techHref(t)}>{t}</a></li>)}</ul></div></aside>
 </div>
 </Base>

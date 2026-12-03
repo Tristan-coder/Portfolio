@@ -6,7 +6,7 @@ status: "Full-stack prototype"
 year: 2026
 role: "Full-stack / project management"
 stack: ["Laravel", "React", "TypeScript", "PostgreSQL", "PHP", "Inertia.js"]
-summary: "A multi-tenant project management app with private workspaces, team invitations, a persistent Kanban board, comments, and notifications."
+summary: "A full-stack project management app with private team workspaces, a persistent Kanban board, task assignments, comments, and deadline reminders."
 image: "/images/taskflow.webp"
 cardImage: "/images/taskflow-card.webp"
 alt: "TaskFlow demo project with a four-column Kanban board, a new task form, project members, and recent activity"

@@ -25,14 +25,21 @@ try{
   clientflow:'ClientFlow',puretrack:'PureTrack',velora:'Velora',learnsphere:'LearnSphere',
   laundryflow:'LaundryFlow','smart-city':'Jollibee',stayease:'StayEase',taskflow:'TaskFlow'
  };
+ const demos={"smart-city": "https://jollibee-frontend-only.vercel.app/", "velora": "https://velora-frontend-only.vercel.app/", "laundryflow": "https://laundry-flow-frontend-only.vercel.app/", "learnsphere": "https://learn-sphere-frontend-only.vercel.app/", "clientflow": "https://client-flow-frontend-only.vercel.app/", "puretrack": "https://pure-track-frontend-only.vercel.app/#/login", "stayease": "https://stay-ease-frontend-only.vercel.app/"};
  await visit('/projects/');
  assert.equal(await page.locator('[data-project]').count(),8);
- assert.equal(await page.locator('[data-project] a.card-source').count(),8);
+ assert.equal(await page.locator('[data-project] a.card-source:not(.card-demo)').count(),8);
  for(const [id,repo] of Object.entries(githubProjects)){
   const url='https://github.com/Tristan-coder/'+repo+'-Frontend-Only';
-  assert.equal(await page.locator('[data-project="'+id+'"] a.card-source').getAttribute('href'),url);
+  assert.equal(await page.locator('[data-project="'+id+'"] a.card-source:not(.card-demo)').getAttribute('href'),url);
+  const demoCard=page.locator('[data-project="'+id+'"] a.card-demo');
+  if(demos[id])assert.equal(await demoCard.getAttribute('href'),demos[id]);
+  else assert.equal(await demoCard.count(),0);
   await visit('/projects/'+id+'/');
   assert.equal(await page.getByRole('link',{name:'View on GitHub',exact:true}).getAttribute('href'),url);
+  const demoPage=page.getByRole('link',{name:'Open live demo',exact:true});
+  if(demos[id])assert.equal(await demoPage.getAttribute('href'),demos[id]);
+  else assert.equal(await demoPage.count(),0);
   await visit('/projects/');
  }
  for(const id of ['resolvehub','empirefactory','craftdeploy','craftdeploy-studio']){
@@ -40,7 +47,7 @@ try{
   assert.equal((await page.request.get(base+'/projects/'+id+'/')).status(),404);
  }
  await visit('/');
- await page.locator('#selected-work [data-project="taskflow"] a.card-source').waitFor();
+ await page.locator('#selected-work [data-project="taskflow"] a.card-source:not(.card-demo)').waitFor();
  await button('Open menu').click();
  await page.getByRole('dialog',{name:'Mobile navigation'}).getByRole('link',{name:'Projects',exact:true}).click();
  await heading('Explore the work.');

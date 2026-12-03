@@ -6,7 +6,7 @@ status: "Frontend demo"
 year: 2026
 role: "Frontend / learning workflows"
 stack: ["React", "TypeScript", "IndexedDB", "Vite"]
-summary: "A learning management demo with course approval, weighted quizzes, feedback, and certificate eligibility."
+summary: "A learning platform demo that follows a course from instructor authoring and admin approval to student enrollment, quiz retakes, and a demo certificate."
 image: "/images/learnsphere.webp"
 cardImage: "/images/learnsphere-card.webp"
 alt: "LearnSphere student dashboard showing course progress and assessments"
@@ -14,11 +14,16 @@ mediaType: "Screenshot"
 rank: 4
 featured: false
 repository: "https://github.com/Tristan-coder/LearnSphere-Frontend-Only"
+demo: "https://learn-sphere-frontend-only.vercel.app/"
 ---
 
 ## Overview
 
 A frontend learning platform for a fictional academy, with Instructor, Student, and Admin demo roles.
+
+## What to try
+
+Use the demo roles to publish a course, then enroll as a student and try a quiz. Retakes keep their own scores.
 
 ## Problem
 

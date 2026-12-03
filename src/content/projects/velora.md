@@ -6,7 +6,7 @@ status: "Frontend demo"
 year: 2026
 role: "Frontend / Astro architecture"
 stack: ["Astro", "React", "TypeScript", "Tailwind CSS"]
-summary: "A cinematic restaurant site with a searchable menu, keyboard-friendly gallery, and simulated table reservations."
+summary: "A fine-dining website where guests can filter dishes, check ingredients and allergens, save favorites, and make a simulated table reservation."
 image: "/images/velora.webp"
 cardImage: "/images/velora-card.webp"
 alt: "VELORA fine-dining landing page with a dark plated duck photograph"
@@ -14,11 +14,16 @@ mediaType: "Screenshot"
 rank: 3
 featured: false
 repository: "https://github.com/Tristan-coder/Velora-Frontend-Only"
+demo: "https://velora-frontend-only.vercel.app/"
 ---
 
 ## Overview
 
 VELORA is a fictional fine-dining concept built as an eight-page static website.
+
+## What to try
+
+Find a dish in the menu, save it to Favorites, then use fictional details to try the reservation flow. No real table is booked.
 
 ## Problem
 

@@ -6,7 +6,7 @@ status: "School demo"
 year: 2026
 role: "Frontend / school project"
 stack: ["React", "TypeScript", "Vite", "Leaflet", "Zustand"]
-summary: "An unofficial school concept with an interactive menu, simulated checkout, pickup QR codes, and eco points."
+summary: "An unofficial school project where visitors customize a meal, order from a fictional branch, and earn eco rewards. Checkout and pickup QR codes are simulated."
 image: "/images/smart-city.webp"
 cardImage: "/images/smart-city-card.webp"
 alt: "Unofficial Smart City school concept with red hero and fried chicken artwork"
@@ -14,11 +14,16 @@ mediaType: "Screenshot"
 rank: 6
 featured: false
 repository: "https://github.com/Tristan-coder/Jollibee-Frontend-Only"
+demo: "https://jollibee-frontend-only.vercel.app/"
 ---
 
 ## Overview
 
 An unofficial student concept about ordering food in a fictional smart city. It is not affiliated with or endorsed by Jollibee.
+
+## What to try
+
+Choose a branch on the city map, customize a meal, and place a demo pickup order to see the QR code and eco points.
 
 ## Problem
 

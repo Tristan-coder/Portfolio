@@ -16,7 +16,7 @@ A dark-first developer portfolio with a filterable project archive, a technology
 
 ## Case studies and scope
 
-Eight entries: TaskFlow, ClientFlow CRM, PureTrack, VELORA, LearnSphere, LaundryFlow, Jollibee Smart City, and StayEase. Each project has a public GitHub link on its card and case-study page. TaskFlow is full-stack despite the repository URL. The thesis page lists the expected research sections but does not invent a topic or findings. Review the descriptions and your individual contributions before sharing the portfolio publicly.
+Eight entries: TaskFlow, ClientFlow CRM, PureTrack, VELORA, LearnSphere, LaundryFlow, Jollibee Smart City, and StayEase. Each project links to GitHub on its card and case-study page. Seven also link to their hosted demos and include a short walkthrough. TaskFlow has no public demo link. TaskFlow is full-stack despite the repository URL. The thesis page lists the expected research sections but does not invent a topic or findings. Review the descriptions and your individual contributions before sharing the portfolio publicly.
 
 ## Add your public details
 
@@ -59,4 +59,4 @@ See [Astro static Cloudflare deployment](https://docs.astro.build/en/guides/depl
 
 ## Verification
 
-Astro type checks and seven archive/search logic tests passed. Chromium checked all 15 route states at 320, 390, 820, and 1440px and exercised category and technology filters, mobile navigation, keyboard command search, reduced motion, and the thesis placeholder. Eight GitHub links were verified in both the archive and case studies. Automated axe checks passed on seven representative pages. The original v1.0.0 build was also checked with a local Lighthouse run and a test `SITE_URL`.
+Astro type checks and seven archive/search logic tests passed. Chromium checked all 15 route states at 320, 390, 820, and 1440px and exercised category and technology filters, mobile navigation, keyboard command search, reduced motion, and the thesis placeholder. Eight GitHub links and seven live-demo destinations were checked in both the archive and case studies. Automated axe checks passed on seven representative pages. The original v1.0.0 build was also checked with a local Lighthouse run and a test `SITE_URL`.

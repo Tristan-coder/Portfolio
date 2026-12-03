@@ -1,4 +1,4 @@
-export type ProjectCard={id:string;title:string;subtitle:string;category:string;status:string;year:number;role:string;stack:string[];summary:string;image:string;cardImage?:string;alt:string;mediaType:string;rank:number;featured:boolean;repository?:string};
+export type ProjectCard={id:string;title:string;subtitle:string;category:string;status:string;year:number;role:string;stack:string[];summary:string;image:string;cardImage?:string;alt:string;mediaType:string;rank:number;featured:boolean;repository?:string;demo?:string};
 export const byRank=(a:ProjectCard,b:ProjectCard)=>a.rank-b.rank;
 export const normalize=(input:string)=>input.trim().toLowerCase();
 export const techHref=(tech:string)=>'/projects/?tech='+encodeURIComponent(tech);

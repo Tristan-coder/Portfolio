@@ -6,7 +6,7 @@ status: "Frontend demo"
 year: 2026
 role: "Frontend / data visualization"
 stack: ["React", "TypeScript", "Vite", "Recharts"]
-summary: "A campus monitoring dashboard that keeps simulated fountain readings, alerts, and maintenance in one view."
+summary: "A campus facilities demo for spotting offline fountains, comparing simulated pH, TDS, and turbidity readings, and tracking alerts and maintenance. No hardware is connected."
 image: "/images/puretrack.webp"
 cardImage: "/images/puretrack-card.webp"
 alt: "PureTrack dashboard displaying fictional campus sensor and maintenance records"
@@ -14,11 +14,16 @@ mediaType: "Screenshot"
 rank: 2
 featured: true
 repository: "https://github.com/Tristan-coder/PureTrack-Frontend-Only"
+demo: "https://pure-track-frontend-only.vercel.app/#/login"
 ---
 
 ## Overview
 
 A frontend client demonstration using fictional sensor data for twelve water fountains in four campus buildings.
+
+## What to try
+
+Select **Use demo credentials**, then **Sign in**. Open a fountain on the campus map to inspect its readings and maintenance history.
 
 ## Problem
 

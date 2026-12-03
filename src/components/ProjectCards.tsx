@@ -13,7 +13,10 @@ export function Cards({items}:{items:ProjectCard[]}){
       <ul className="tags" aria-label="Technologies">{p.stack.slice(0,4).map(t=><li key={t}>{t}</li>)}</ul>
       <div className="card-actions">
         <span className="card-status"><i></i>{p.status}</span>
+        <div className="card-links">
+        {p.demo && <a className="text-link card-source card-demo" href={p.demo} aria-label={p.title + ' live demo'}>Live demo <ArrowUpRight size={14} aria-hidden="true"/></a>}
         {p.repository && <a className="text-link card-source" href={p.repository} aria-label={p.title + ' on GitHub'}><Code2 size={15} aria-hidden="true"/> GitHub <ArrowUpRight size={14} aria-hidden="true"/></a>}
+        </div>
       </div>
     </div>
   </article>)}</div>;
