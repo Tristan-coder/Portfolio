@@ -13,6 +13,7 @@ alt: "PureTrack dashboard displaying fictional campus sensor and maintenance rec
 mediaType: "Screenshot"
 rank: 2
 featured: true
+repository: "https://github.com/Tristan-coder/PureTrack-Frontend-Only"
 ---
 
 ## Overview

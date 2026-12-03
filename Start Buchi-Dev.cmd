@@ -1,0 +1,13 @@
+@echo off
+setlocal
+cd /d "%~dp0"
+where node >nul 2>nul
+if errorlevel 1 (
+  echo Please install Node.js 24 LTS, then open this file again.
+  pause
+  exit /b 1
+)
+echo Open http://127.0.0.1:4185 in Edge or Chrome.
+echo Leave this window open while browsing the portfolio.
+node scripts\serve.mjs
+if errorlevel 1 pause

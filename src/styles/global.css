@@ -89,7 +89,9 @@ dialog::backdrop{background:#020a14ca}
 .project-body{padding:16px;flex:1;display:flex;flex-direction:column;min-width:0}.card-meta{display:flex;align-items:center;justify-content:space-between;gap:4px;color:#a1def0;font:650 .68rem/1.35 var(--font-mono);letter-spacing:.07em;text-transform:uppercase}
 .project-body h3{margin:9px 0 7px;font-size:clamp(1.42rem,2.65vw,2.03rem)}.project-body h3 a:hover{color:#90ebff}.project-summary{color:#c0d0e1;font-size:.86rem;margin-bottom:13px}
 .tags{display:flex;flex-wrap:wrap;gap:6px}.tags li{color:#bed9ed;border:1px solid #335470;background:#122b44;padding:3px 6px;border-radius:5px;font:620 .65rem/1.36 var(--font-mono)}.tags a:hover{color:#7ce8ff;text-decoration:underline}
-.card-status{margin-top:auto;padding-top:13px;display:flex;align-items:center;gap:6px;color:#a8c1d6;font:.72rem/1.35 var(--font-mono)}.card-status i{width:6px;height:6px}
+.card-actions{margin-top:auto;padding-top:8px;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:4px 12px;flex-wrap:wrap}
+.card-status{display:flex;align-items:center;gap:6px;color:#a8c1d6;font:.72rem/1.35 var(--font-mono)}.card-status i{width:6px;height:6px}
+.card-source{gap:.35rem;font-size:.8rem;white-space:nowrap}
 .dark-band{background:#091a2b;border-block:1px solid #27445b}
 .stack-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:17px;align-items:start}
 .constellation{position:relative;isolation:isolate;height:clamp(390px,43vw,530px);background:radial-gradient(ellipse at 50% 50%,#172e52 0%,#0b2035 58%,#081b2d);overflow:hidden}

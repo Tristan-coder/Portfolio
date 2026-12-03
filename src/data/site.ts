@@ -3,7 +3,7 @@ export const profile={
   name:'Tristan',
   brand:'Buchi-Dev',
   email:'',
-  github:'',
+  github:'https://github.com/Tristan-coder',
   linkedin:'',
   resume:'',
   availability:'Portfolio online locally'
@@ -21,7 +21,7 @@ export const destinations=[
 export const techGroups=[
   {name:'Frontend',items:['React','JavaScript','TypeScript','Astro']},
   {name:'Backend',items:['Express','PHP','Laravel','Java']},
-  {name:'Databases',items:['MySQL','MongoDB']},
+  {name:'Databases',items:['MySQL','MongoDB','PostgreSQL']},
   {name:'Messaging / IoT',items:['MQTT']},
 ] as const;
 export const technologies=techGroups.flatMap(g=>[...g.items]);

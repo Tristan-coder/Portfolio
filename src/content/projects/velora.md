@@ -12,7 +12,8 @@ cardImage: "/images/velora-card.webp"
 alt: "VELORA fine-dining landing page with a dark plated duck photograph"
 mediaType: "Screenshot"
 rank: 3
-featured: true
+featured: false
+repository: "https://github.com/Tristan-coder/Velora-Frontend-Only"
 ---
 
 ## Overview

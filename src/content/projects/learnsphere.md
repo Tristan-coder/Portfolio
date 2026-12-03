@@ -13,6 +13,7 @@ alt: "LearnSphere student dashboard showing course progress and assessments"
 mediaType: "Screenshot"
 rank: 4
 featured: false
+repository: "https://github.com/Tristan-coder/LearnSphere-Frontend-Only"
 ---
 
 ## Overview

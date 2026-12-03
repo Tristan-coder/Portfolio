@@ -12,15 +12,15 @@ A dark-first developer portfolio with a filterable project archive, a technology
 3. Double-click the launcher and open **http://127.0.0.1:4185** in Chrome or Edge. Leave the terminal window open.
 4. The prebuilt preview does not require `npm install`.
 
-**Quick tour:** Press **Ctrl+K** (or **⌘K** on macOS), search for **VELORA**, and select its case study. Open **Tech Stack → Express → Open filtered archive** to see ResolveHub. Try **Projects → School** for the Smart City project. Search for **quasar** in the command palette to find a hidden transmission.
+**Quick tour:** Press **Ctrl+K** (or **⌘K** on macOS), search for **VELORA**, and select its case study. Open **Tech Stack → PostgreSQL → Open filtered archive** to see TaskFlow. Try **Projects → School** for the Smart City project. Search for **quasar** in the command palette to find a hidden transmission.
 
 ## Case studies and scope
 
-Nine entries: ClientFlow CRM, PureTrack, VELORA, LearnSphere, LaundryFlow, Jollibee Smart City, StayEase, ResolveHub, and EmpireFactory. Their pages differentiate frontend demos, the ResolveHub full-stack prototype, and the EmpireFactory staging pilot. Screenshots show project demos; ResolveHub uses a labeled architecture diagram. The thesis page lists the expected research sections but does not invent a topic or findings. Review the descriptions and your individual contributions before sharing the portfolio publicly.
+Eight entries: TaskFlow, ClientFlow CRM, PureTrack, VELORA, LearnSphere, LaundryFlow, Jollibee Smart City, and StayEase. Each project has a public GitHub link on its card and case-study page. TaskFlow is full-stack despite the repository URL. The thesis page lists the expected research sections but does not invent a topic or findings. Review the descriptions and your individual contributions before sharing the portfolio publicly.
 
 ## Add your public details
 
-- **Contact:** Edit `src/data/site.ts` and fill only the email, GitHub, LinkedIn, and résumé URLs you want public. Empty fields are hidden. If you add a local résumé, place the PDF in `public/` and set `resume: '/resume.pdf'`.
+- **Contact:** Edit `src/data/site.ts` and change the linked GitHub profile or add the email, LinkedIn, and résumé links you want public. Empty fields are hidden. If you add a local résumé, place the PDF in `public/` and set `resume: '/resume.pdf'`.
 - **Projects:** Edit or add a Markdown file in `src/content/projects/`. Its filename determines the route. Use a unique rank, category, status, stack, summary, image path, and alt text. Optional `demo` and `repository` URLs are hidden if missing. Keep screenshots in `public/images/`. Set optional `cardImage` to a compressed archive thumbnail; otherwise the archive uses the main image.
 - **Thesis:** The landing page is `src/pages/thesis.astro`. Replace its unpublished sections when the title, methodology, results, and resources are ready.
 - **Brand:** The PNG/SVG wordmark is in `public/brand/`; the tab mark is `public/favicon.svg`. Keep the font licenses in `licenses/` if redistributing the source.
@@ -59,4 +59,4 @@ See [Astro static Cloudflare deployment](https://docs.astro.build/en/guides/depl
 
 ## Verification
 
-Astro type checks and seven archive/search logic tests passed. Chromium checked all 16 route states at 320, 390, 820, and 1440px and exercised category and technology filters, mobile navigation, keyboard command search, reduced motion, and the thesis placeholder. Automated axe checks passed on six representative pages. The original v1.0.0 build was also checked with a local Lighthouse run and a test `SITE_URL`.
+Astro type checks and seven archive/search logic tests passed. Chromium checked all 15 route states at 320, 390, 820, and 1440px and exercised category and technology filters, mobile navigation, keyboard command search, reduced motion, and the thesis placeholder. Eight GitHub links were verified in both the archive and case studies. Automated axe checks passed on seven representative pages. The original v1.0.0 build was also checked with a local Lighthouse run and a test `SITE_URL`.

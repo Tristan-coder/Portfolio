@@ -13,6 +13,7 @@ alt: "StayEase hotel homepage with a resort photograph and room booking entry po
 mediaType: "Screenshot"
 rank: 7
 featured: false
+repository: "https://github.com/Tristan-coder/StayEase-Frontend-Only"
 ---
 
 ## Overview

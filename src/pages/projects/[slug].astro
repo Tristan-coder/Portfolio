@@ -26,7 +26,7 @@ const d=entry.data;
   </div>
   <aside class="case-aside"><div class="panel"><p class="eyebrow"><Layers3 size={17}/> PROJECT STACK</p><ul class="tags">{d.stack.map(t=><li><a href={techHref(t)}>{t}</a></li>)}</ul><div class="case-links">
   {d.demo&&<a class="text-link" href={d.demo}>Open demo <ArrowUpRight size={17}/></a>}
-  {d.repository&&<a class="text-link" href={d.repository}>View source <ArrowUpRight size={17}/></a>}
+  {d.repository&&<a class="text-link" href={d.repository}>View on GitHub <ArrowUpRight size={17}/></a>}
   {!(d.demo||d.repository)&&<p>Public demo and repository links aren’t listed yet.</p>}
   </div></div></aside>
 </div>

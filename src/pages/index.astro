@@ -23,11 +23,11 @@ const projects=await cards();
     </div>
     <div class="hero-footer">
       <a href="#selected-work"><ArrowDown size={17}/> SCROLL TO EXPLORE</a>
-      <span><span></span>PORTFOLIO V1.0</span>
+      <span><span></span>PORTFOLIO V1.1.1</span>
     </div>
   </section>
 </div>
-<div class="stat-band"><div class="wrap stats"><div><strong>0{projects.length}</strong><span>DOCUMENTED PROJECTS</span></div><div><Braces size={22}/><span>INTERFACES · APIs · DATA</span></div><div><FlaskConical size={22}/><span>THESIS IN PROGRESS</span></div></div></div>
+<div class="stat-band"><div class="wrap stats"><div><strong>{String(projects.length).padStart(2,'0')}</strong><span>DOCUMENTED PROJECTS</span></div><div><Braces size={22}/><span>INTERFACES · APIs · DATA</span></div><div><FlaskConical size={22}/><span>THESIS IN PROGRESS</span></div></div></div>
 <section id="selected-work" class="wrap section" data-reveal>
   <div class="section-top"><div><p class="eyebrow"><span></span> 01 / PROJECT ARCHIVE</p><h2>Selected work<span>.</span></h2><p>Explore the problem, the engineering decisions, and what each project actually verified.</p></div><a class="text-link" href="/projects/">View all projects <ArrowUpRight size={18}/></a></div>
   <Cards items={projects.filter(p=>p.featured)}/>

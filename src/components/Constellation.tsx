@@ -3,7 +3,7 @@ import { ArrowRight, Orbit } from 'lucide-react';
 import { techGroups } from '../data/site';
 import { techHref,type ProjectCard } from '../data/explore';
 const nodes=[
-  [16,24],[46,14],[72,29],[88,17],[89,55],[72,70],[89,84],[65,89],[38,82],[21,64],[10,87]
+  [16,24],[46,14],[72,29],[88,17],[89,55],[72,70],[89,84],[65,89],[38,82],[21,64],[18,45],[10,87]
 ] as const;
 const list=techGroups.flatMap(g=>g.items);
 export default function Constellation({projects}:{projects:ProjectCard[]}){

@@ -13,6 +13,7 @@ alt: "Unofficial Smart City school concept with red hero and fried chicken artwo
 mediaType: "Screenshot"
 rank: 6
 featured: false
+repository: "https://github.com/Tristan-coder/Jollibee-Frontend-Only"
 ---
 
 ## Overview

@@ -7,7 +7,7 @@ import { technologies } from '../../data/site';
 const projects=await cards();
 const allTech=[...new Set([...technologies,...projects.flatMap(p=>p.stack)])].sort((a,b)=>a.localeCompare(b));
 ---
-<Base title="Projects" description="Browse Tristan’s case studies from frontend demos to a multi-tenant help desk and a Minecraft automation plugin.">
+<Base title="Projects" description="Browse Tristan’s case studies from frontend demos to a full-stack project management app.">
 <PageLead eyebrow="01 / PROJECT ARCHIVE" title="Explore the work." description="Browse completed demos and prototypes by category, technology, or keyword. Each case study explains the problem, implementation, and verified results."/>
 <div class="wrap content-bottom"><ProjectExplorer projects={projects} technologies={allTech} client:load/></div>
 </Base>

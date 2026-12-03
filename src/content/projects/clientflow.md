@@ -13,6 +13,7 @@ alt: "ClientFlow CRM board with deals organized by pipeline stage"
 mediaType: "Screenshot"
 rank: 1
 featured: true
+repository: "https://github.com/Tristan-coder/ClientFlow-Frontend-Only"
 ---
 
 ## Overview

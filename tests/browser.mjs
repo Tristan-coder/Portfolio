@@ -3,7 +3,7 @@ import AxeBuilder from '@axe-core/playwright';
 import assert from 'node:assert/strict';
 import {mkdir} from 'node:fs/promises';
 const base=process.env.BASE_URL||'http://127.0.0.1:4185';
-const paths=['/','/projects/','/stack/','/thesis/','/about/','/contact/',...['clientflow','puretrack','velora','learnsphere','laundryflow','smart-city','stayease','resolvehub','empirefactory'].map(id=>'/projects/'+id+'/'),'/nonexistent/'];
+const paths=['/','/projects/','/stack/','/thesis/','/about/','/contact/',...['clientflow','puretrack','velora','learnsphere','laundryflow','smart-city','stayease','taskflow'].map(id=>'/projects/'+id+'/'),'/nonexistent/'];
 const browser=await chromium.launch(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH,args:['--no-sandbox','--disable-dev-shm-usage','--disable-gpu']}:{});
 const ctx=await browser.newContext({reducedMotion:'reduce'});const page=await ctx.newPage();page.setDefaultTimeout(6500);
 const errors=[];page.on('pageerror',e=>errors.push(e.message));
@@ -21,7 +21,27 @@ try{
    assert.match(await page.title(),/Buchi-Dev/);
   }
  }
- await visit('/');await button('Open menu').click();
+ const githubProjects={
+  clientflow:'ClientFlow',puretrack:'PureTrack',velora:'Velora',learnsphere:'LearnSphere',
+  laundryflow:'LaundryFlow','smart-city':'Jollibee',stayease:'StayEase',taskflow:'TaskFlow'
+ };
+ await visit('/projects/');
+ assert.equal(await page.locator('[data-project]').count(),8);
+ assert.equal(await page.locator('[data-project] a.card-source').count(),8);
+ for(const [id,repo] of Object.entries(githubProjects)){
+  const url='https://github.com/Tristan-coder/'+repo+'-Frontend-Only';
+  assert.equal(await page.locator('[data-project="'+id+'"] a.card-source').getAttribute('href'),url);
+  await visit('/projects/'+id+'/');
+  assert.equal(await page.getByRole('link',{name:'View on GitHub',exact:true}).getAttribute('href'),url);
+  await visit('/projects/');
+ }
+ for(const id of ['resolvehub','empirefactory','craftdeploy','craftdeploy-studio']){
+  assert.equal(await page.locator('[data-project="'+id+'"]').count(),0);
+  assert.equal((await page.request.get(base+'/projects/'+id+'/')).status(),404);
+ }
+ await visit('/');
+ await page.locator('#selected-work [data-project="taskflow"] a.card-source').waitFor();
+ await button('Open menu').click();
  await page.getByRole('dialog',{name:'Mobile navigation'}).getByRole('link',{name:'Projects',exact:true}).click();
  await heading('Explore the work.');
  await button('School').click();
@@ -44,18 +64,19 @@ try{
  await visit('/stack/');
  await button('MQTT').click();
  await page.getByText('No published case study uses MQTT yet.',{exact:true}).waitFor();
- await button('Express').click();
- await page.getByText('1 case study uses Express.',{exact:true}).waitFor();
+ await button('PostgreSQL').click();
+ await page.getByText('1 case study uses PostgreSQL.',{exact:true}).waitFor();
  await page.getByRole('link',{name:'Open filtered archive'}).click();
- await page.locator('[data-project="resolvehub"]').waitFor();
- await page.waitForFunction(()=>[...document.querySelectorAll('select')].some(e=>e.value==='Express'));
+ await page.locator('[data-project="taskflow"]').waitFor();
+ await page.waitForFunction(()=>[...document.querySelectorAll('select')].some(e=>e.value==='PostgreSQL'));
  assert.equal(await page.locator('[data-project]').count(),1);
- await page.getByRole('link',{name:'Case study: ResolveHub'}).click();
- await heading('ResolveHub.');
+ await page.getByRole('link',{name:'Case study: TaskFlow'}).click();
+ await heading('TaskFlow.');
  await heading('Engineering');
  await visit('/');
  assert.equal(await page.locator('.hero-art picture').evaluate(e=>getComputedStyle(e).animationName),'none');
  const trigger=page.getByRole('button',{name:/Open command palette/});
+ await page.waitForFunction(()=>document.querySelector(".command-trigger")?.closest("astro-island:not([ssr])"));
  await trigger.focus();
  await page.keyboard.press('Control+k');
  const dialog=page.getByRole('dialog',{name:'Command palette'});
@@ -74,7 +95,7 @@ try{
  await dialog.waitFor({state:'hidden'});
  await page.waitForFunction(()=>document.activeElement?.classList.contains('command-trigger'));
  await page.setViewportSize({width:1440,height:930});
- for(const path of ['/','/projects/','/stack/','/thesis/','/contact/','/projects/clientflow/']){
+ for(const path of ['/','/projects/','/stack/','/thesis/','/contact/','/projects/clientflow/','/projects/taskflow/']){
   await visit(path);
   const violations=(await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze()).violations;
   assert.deepEqual(violations.map(v=>[v.id,v.nodes.map(n=>n.target)]),[],`axe ${path}`);
@@ -85,5 +106,5 @@ try{
    await visit('/');await page.evaluate(()=>document.fonts.ready);await page.locator('.hero-art img').evaluate(i=>i.decode());await page.screenshot({path:process.env.SHOTS+'/Buchi-Dev-Homepage.png'});
    await page.setViewportSize({width:390,height:950});await visit('/projects/');await page.evaluate(()=>document.fonts.ready);await page.screenshot({path:process.env.SHOTS+'/Buchi-Dev-Mobile.png'});
  }
- console.log('Passed: 64 route/viewport checks, archive filters/deep links, tech explorer, mobile nav, keyboard palette, reduced motion, axe on 6 pages; no page errors.');
+ console.log('Passed: 60 route/viewport checks, 8 repository links in the archive and case studies, archive filters/deep links, tech explorer, mobile nav, keyboard palette, reduced motion, axe on 7 pages; no page errors.');
 }finally{await browser.close();}

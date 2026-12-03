@@ -13,6 +13,7 @@ alt: "LaundryFlow dashboard with order totals and pickup activity"
 mediaType: "Screenshot"
 rank: 5
 featured: false
+repository: "https://github.com/Tristan-coder/LaundryFlow-Frontend-Only"
 ---
 
 ## Overview
