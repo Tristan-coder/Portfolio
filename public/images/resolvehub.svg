@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="590" viewBox="0 0 1050 590">
+<rect width="1050" height="590" fill="#0a1d32"/><path stroke="#17324a" d="M0 180h1050M0 415h1050M105 0v590m220-590v590m400-590v590m220-590v590"/>
+<rect x="55" y="40" width="940" height="510" rx="18" fill="#0c243c" stroke="#26506a"/>
+<text x="100" y="108" fill="#5de1ff" font-family="monospace" font-size="23" letter-spacing="4">RESOLVEHUB // SYSTEM DIAGRAM</text>
+<g fill="#142f4c" stroke="#427c95" stroke-width="2"><rect x="100" y="215" width="235" height="150" rx="15"/><rect x="408" y="215" width="235" height="150" rx="15"/><rect x="715" y="215" width="235" height="150" rx="15"/></g>
+<g fill="#f1f7ff" font-family="sans-serif" text-anchor="middle" font-size="30" font-weight="700"><text x="218" y="287">React</text><text x="525" y="287">Express</text><text x="832" y="287">MongoDB</text></g>
+<g fill="#adbfd0" font-family="monospace" text-anchor="middle" font-size="17"><text x="218" y="322">Ticket interface</text><text x="525" y="322">Workspace API</text><text x="832" y="322">Tenant data</text></g>
+<path d="M343 290h55m-8-8 8 8-8 8m258-8h55m-8-8 8 8-8 8" stroke="#5de1ff" stroke-width="3" fill="none"/><text x="101" y="477" fill="#a9bed3" font-family="monospace" font-size="18">Architecture overview · full-stack prototype</text>
+</svg>

@@ -1,0 +1,19 @@
+---
+import { BookOpen, ClipboardList, FileText, FlaskConical, Layers3, ListChecks, MonitorCog, Target } from 'lucide-react';
+import Base from '../layouts/Base.astro';
+import PageLead from '../components/PageLead.astro';
+const modules=[
+ ['Research overview','Title, field, and abstract.',BookOpen],['Problem definition','Background, research gap, and objectives.',Target],
+ ['Proposed solution','System concept and key capabilities.',FlaskConical],['Architecture','Components, data model, and data flow.',Layers3],
+ ['Methodology','Development and evaluation approach.',ClipboardList],['Implementation','Interfaces, modules, and integrations.',MonitorCog],
+ ['Results','Testing, findings, and evaluation.',ListChecks],['Resources','Paper, presentation, repository, and demo.',FileText]
+] as const;
+---
+<Base title="Thesis Research" description="Tristan’s thesis research log. The topic, implementation, and results haven’t been published.">
+<PageLead eyebrow="03 / ACADEMIC RESEARCH" title="Research in progress." description="This space is reserved for my thesis. I haven’t published the topic, methods, or findings yet."/>
+<div class="wrap content-bottom">
+  <div class="research-callout panel"><span class="scope-small"><FlaskConical size={28}/></span><div><p class="eyebrow">THESIS LOG / 001</p><h2>Awaiting confirmed details.</h2><p>The sections below show what this case study will document, not research results.</p></div></div>
+  <div class="module-grid">{modules.map(([name,description,Icon],i)=><article class="panel"><div><Icon size={23}/><span>0{i+1}</span></div><h3>{name}</h3><p>{description}</p><small>Not published</small></article>)}</div>
+  <a class="button secondary" href="/projects/">Browse completed case studies</a>
+</div>
+</Base>

@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import PageLead from '../components/PageLead.astro';
+import Constellation from '../components/Constellation';
+import { cards } from '../data/projects';
+---
+<Base title="Tech Stack" description="An interactive index of technologies linked to Tristan’s software case studies.">
+<PageLead eyebrow="02 / SKILLS & TOOLS" title="Technology universe." description="Explore frontend, backend, database, and IoT technologies. Published case studies appear only when that technology was used in the recorded build."/>
+<div class="wrap content-bottom"><Constellation projects={await cards()} client:load/><p class="stack-note">Learning and exploration aren’t the same as shipped work. Technologies without a published case study are marked accordingly.</p></div>
+</Base>

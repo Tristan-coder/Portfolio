@@ -1,0 +1,15 @@
+---
+import { ArrowUpRight, GitFork, UserRound, Mail, Paperclip, Radio } from 'lucide-react';
+import Base from '../layouts/Base.astro';
+import PageLead from '../components/PageLead.astro';
+import { profile } from '../data/site';
+const methods=[['Email',profile.email?'mailto:'+profile.email:'',Mail],['GitHub',profile.github,GitFork],['LinkedIn',profile.linkedin,UserRound],['Résumé',profile.resume,Paperclip]] as const;
+const active=methods.filter(m=>m[1]);
+---
+<Base title="Contact" description="Public contact channels and collaboration information for Tristan’s developer portfolio.">
+<PageLead eyebrow="05 / ESTABLISH CONNECTION" title="Let’s talk." description="For software projects, collaboration, or a closer look at how a case study was built."/>
+<div class="wrap content-bottom">
+<section class="contact-panel panel"><span class="scope-small"><Radio size={26}/></span>
+  {active.length?<><h2>Contact Tristan</h2><div class="actions">{active.map(([label,href,Icon])=><a href={href} class="button primary"><Icon size={18}/> {label} <ArrowUpRight size={16}/></a>)}</div></>:<><h2>Contact details aren’t published yet.</h2><p>No email, social profile, or résumé is listed on this version of the portfolio.</p><div class="actions"><a href="/projects/" class="button primary">Explore the project archive <ArrowUpRight size={17}/></a><a href="/about/" class="button secondary">About Tristan</a></div></>}
+</section></div>
+</Base>

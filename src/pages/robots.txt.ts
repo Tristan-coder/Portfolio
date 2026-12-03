@@ -1,0 +1,1 @@
+export const GET=()=>new Response(`User-agent: *\nAllow: /\n${import.meta.env.SITE?'Sitemap: '+new URL('/sitemap-index.xml',import.meta.env.SITE).href+'\n':''}`,{headers:{'Content-Type':'text/plain; charset=utf-8'}});

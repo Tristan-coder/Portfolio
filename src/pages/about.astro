@@ -1,0 +1,18 @@
+---
+import { ArrowUpRight, Braces, ClipboardCheck, Layers3 } from 'lucide-react';
+import Base from '../layouts/Base.astro';
+import PageLead from '../components/PageLead.astro';
+const notes=[
+ ['Start with the work','Map what someone is trying to do before choosing components or designing a schema.',Layers3],
+ ['Make the rules explicit','Keep decisions like pricing, permissions, or scoring separate from the interface so they can be verified.',Braces],
+ ['Prove one complete flow','Test the important workflow from input through the saved result. Be clear about what the demo doesn’t prove.',ClipboardCheck]
+] as const;
+---
+<Base title="About Tristan" description="Meet Tristan, an IT student building full-stack systems and frontend demos.">
+<PageLead eyebrow="04 / BEHIND THE CODE" title="Hi, I’m Tristan." description="I’m an IT student focused on software engineering. My portfolio covers browser interfaces, backend APIs, data modeling, and projects that bring those pieces together."/>
+<div class="wrap content-bottom">
+<section class="about-split panel about-panel"><div><p class="eyebrow">DEVELOPMENT FOCUS</p><h2>Build from the workflow.</h2><p>I’m especially interested in making complicated work easy to follow, whether that’s booking a room, handling a ticket, or figuring out why a sensor went offline.</p></div><div><p class="eyebrow">CURRENT DIRECTION</p><h2>From demo to system.</h2><p>I use prototypes to test the interface and the rules. Then I can ask what a real deployment needs: durable data, real roles, integrations, and better checks.</p></div></section>
+<section class="section"><div class="section-top"><div><p class="eyebrow">HOW I APPROACH A BUILD</p><h2>Engineering notes<span>.</span></h2></div></div><div class="module-grid">{notes.map(([name,description,Icon])=><article class="panel"><div><Icon size={23}/></div><h3>{name}</h3><p>{description}</p></article>)}</div></section>
+<div class="actions"><a class="button primary" href="/projects/">Explore the work <ArrowUpRight size={17}/></a><a class="button secondary" href="/contact/">Contact</a></div>
+</div>
+</Base>
